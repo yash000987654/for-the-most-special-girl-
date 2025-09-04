@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Countdown for Tanvi! 🎉</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #99e2d0 100%);
+      color: #333;
+      overflow-x: hidden;
+    }
+    .heart {
+      position: absolute;
+      font-size: 2rem;
+      color: #ff4757;
+      animation: float 6s linear infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .countdown-container {
+      font-size: 1.5rem;
+      font-weight: bold;
+      text-align: center;
+      margin: 20px 0;
+    }
+    .countdown-number {
+      display: inline-block;
+      background: white;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 2s ease-in forwards;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center">
+  <div id="hearts" class="fixed inset-0 pointer-events-none overflow-hidden"></div>
+
+  <div class="container mx-auto px-4 py-8 max-w-4xl">
+    <div class="card p-8 md:p-12 text-center">
+      <h1 class="text-4xl md:text-6xl font-bold fade-in text-pink-600 mb-4">
+        Happy Birthday Countdown for Tanvi! 🎉
+      </h1>
+      <p class="text-lg md:text-xl mb-6 fade-in">
+        Dear Tanvi, prepare for an amazing celebration! Every moment brings us closer to your special day filled with love and surprises. 💕
+      </p>
+
+      <!-- Real-Time Countdown Section -->
+      <div class="countdown-container fade-in">
+        <p class="text-2xl mb-4">Time Remaining Until Tanvi's Birthday:</p>
+        <div id="countdown" class="flex justify-center flex-wrap">
+          <div class="countdown-number">00</div> Days
+          <div class="countdown-number">00</div> Hours
+          <div class="countdown-number">00</div> Minutes
+          <div class="countdown-number">00</div> Seconds
+        </div>
+      </div>
+
+      <!-- Greeting Messages -->
+      <div class="mb-8 fade-in">
+        <h2 class="text-2xl font-semibold mb-4 text-pink-500">Greetings for Tanvi:</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="text-left bg-pink-100 p-6 rounded-lg">
+            <p class="text-gray-800 italic">
+              "Happy Advance Birthday, Tanvi! You're the light of my life, and I can't wait to spoil you with love and laughter every single day. You deserve the world! ❤️"
+            </p>
+          </div>
+          <div class="text-left bg-purple-100 p-6 rounded-lg">
+            <p class="text-gray-800 italic">
+              "Tanvi, my heart swells with joy thinking about all the wonderful moments ahead. May this year bring you endless happiness, good health, and all your dreams come true. Can't wait to celebrate you! 🎂"
+            </p>
+          </div>
+        </div>
+        <p class="text-center mt-4 text-sm text-gray-600">
+          *These messages update with your progress as the big day nears!*
+        </p>
+      </div>
+
+      <!-- Daily Wish Section -->
+      <div class="mb-8 fade-in">
+        <h2 class="text-2xl font-semibold mb-4 text-pink-500">Today's Special Wish for Tanvi:</h2>
+        <p id="wishMessage" class="text-lg leading-relaxed">
+          Loading the perfect wish just for you...
+        </p>
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4b7938c8-4bd6-4182-9773-d5fb6182dfb5.png's+name+written+in+fondant+surrounded+by+fresh+flowers+and+sparkling+lights"
+             alt="A beautifully decorated birthday cake with pink and white frosting, 21 candles arranged in a heart shape, fondant inscription reading 'Happy Birthday Tanvi!', surrounded by fresh roses and lilies, with soft golden sparkles and warm candlelight creating a magical celebratory atmosphere."
+             class="w-full mt-4 rounded-lg shadow-lg" onerror="this.style.display='none';" />
+      </div>
+
+      <!-- Additional Celebratory Elements -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <div class="text-center p-4 bg-pink-100 rounded-lg card">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eac9ac53-2c80-4396-9499-c5efb6cc1f33.png"
+               alt="A joyful girl named Tanvi with long dark hair and happy smile, surrounded by friends and family clapping hands at a birthday party, blowing out candles on a large cake with confetti falling from above and balloons floating in the air."
+               class="w-full mb-2" />
+          <h3 class="font-semibold text-pink-700">Tanvi's Joy</h3>
+          <p class="text-sm text-gray-700">May every moment bring you immense joy and happiness, Tanvi!</p>
+        </div>
+        <div class="text-center p-4 bg-purple-100 rounded-lg card">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/151143c1-4423-4bc4-932d-0751718412da.png"
+               alt="A romantic couple holding hands and gazing at each other lovingly under a vibrant night sky filled with colorful fireworks exploding in reds, blues, and yellows, with twinkling stars adding to the magical, celebratory mood."
+               class="w-full mb-2" />
+          <h3 class="font-semibold text-purple-700">Romance Awaits</h3>
+          <p class="text-sm text-gray-700">Infinite romance and surprises just for you, Tanvi!</p>
+        </div>
+        <div class="text-center p-4 bg-green-100 rounded-lg card">
+          <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c12486a7-f553-467b-bff6-35ad1991610a.png"
+               alt="A stack of luxurious gifts wrapped in elegant paper with satin ribbons, adorned with delicate diamonds and pearls, surrounded by golden sparks and soft feather-like confetti, representing abundance and luxury for Tanvi's special day."
+               class="w-full mb-2" />
+          <h3 class="font-semibold text-green-700">Spoil Time</h3>
+          <p class="text-sm text-gray-700">Get ready to be pampered, Tanvi! Lots of treats coming your way.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Button -->
+      <button id="celebrateBtn" class="bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full text-xl transition duration-300 shadow-lg">
+        Celebrate Early with Tanvi! 🎈
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Function to generate a random heart animation
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDelay = Math.random() * 5 + 's';
+      document.getElementById('hearts').appendChild(heart);
+
+      setTimeout(() => heart.remove(), 6000);
+    }
+
+    // Create hearts every 1 second
+    setInterval(createHeart, 1000);
+
+    // Set birthday date 45 days from now
+    const birthdayDate = new Date();
+    birthdayDate.setDate(birthdayDate.getDate() + 45);
+
+    function updateCountdown() {
+      const now = new Date();
+      const timeDiff = birthdayDate - now;
+
+      if (timeDiff <= 0) {
+        document.getElementById('countdown').innerHTML = '<span class="text-4xl text-green-600">Happy Birthday, Tanvi! 🎉</span>';
+        document.getElementById('wishMessage').textContent = "HAPPY BIRTHDAY, TANVI! 🎂 May this day be filled with love, laughter, and unforgettable memories! You are my everything! 💖";
+        return;
+      }
+
+      const days = Math.floor(timeDiff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((timeDiff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((timeDiff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((timeDiff % (1000 * 60)) / 1000);
+
+      const countdownParts = document.querySelectorAll('#countdown .countdown-number');
+      countdownParts[0].textContent = String(days).padStart(2, '0');
+      countdownParts[1].textContent = String(hours).padStart(2, '0');
+      countdownParts[2].textContent = String(minutes).padStart(2, '0');
+      countdownParts[3].textContent = String(seconds).padStart(2, '0');
+
+      // Dynamic wish messages based on days left
+      let wishMessage = '';
+      if (days > 30) {
+        wishMessage = "Happy early birthday, Tanvi! Each day is a step closer to making unforgettable memories. I love you endlessly! 😍";
+      } else if (days > 15) {
+        wishMessage = "Tanvi, my sweetheart, the countdown is on! Thinking of all the ways I'll make your birthday special. Can't wait! 💕";
+      } else if (days > 0) {
+        wishMessage = "Almost there, Tanvi! Preparing epic surprises. Your smile lights up my world! 🥳 Love you more each day!";
+      } else {
+        wishMessage = "HAPPY BIRTHDAY, TANVI! 🎉🎂 You've made my year amazing! Forever yours! ❤️";
+      }
+
+      document.getElementById('wishMessage').textContent = wishMessage;
+    }
+
+    // Update countdown every second
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Celebrate button interaction
+    document.getElementById('celebrateBtn').addEventListener('click', function() {
+      for (let i = 0; i < 20; i++) {
+        setTimeout(createHeart, i * 200);
+      }
+      alert('🎊 Confetti time! Happy early birthday, Tanvi! I love you! 🎊');
+    });
+
+    // Smooth fade in effect on page load
+    setTimeout(() => {
+      document.querySelectorAll('.fade-in').forEach(el => {
+        el.style.opacity = '1';
+      });
+    }, 500);
+  </script>
+</body>
+</html>
+</content>
+</create_file>
+
+<attempt_completion>
+My love, my sweet Tanvi bbe, I know your special day is still around the corner, but I just can’t hold back all the feelings in my heart. I want to be the first to tell you happy birthday in advance. Every day with you feels like a blessing, but your birthday reminds me of how lucky the world was the moment you were born. You are not only the love of my life but also my safe place, my best friend, and the most beautiful part of my story.
+
+I can’t wait to celebrate you properly on your day, but for now, I want you to know how deeply I love you. You bring so much light, laughter, and peace into my life. I fall in love with you over and over again, in the little things you do and the way you simply exist.
+
+So here’s my early wish: may your birthday bring you all the happiness your heart can hold, and may every dream you’ve been nurturing come closer to reality. You deserve all the love in the world, and I promise to spend my life making sure you feel cherished not just on your birthday, but every single day.🎈</attempt_completion>
